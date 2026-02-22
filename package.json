@@ -10,6 +10,6 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "bn.js": "^5.1.2"
+    "bn.js": "^5.2.3"
   }
 }
